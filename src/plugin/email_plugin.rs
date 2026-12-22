@@ -1685,6 +1685,7 @@ mod tests {
             },
         );
 
+        #[allow(unsafe_code)]
         unsafe {
             std::env::set_var("PRX_TEST_IMAP_OAUTH_TOKEN", "new-imap");
             std::env::set_var("PRX_TEST_SMTP_OAUTH_TOKEN", "new-smtp");

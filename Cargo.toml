@@ -5,7 +5,7 @@ edition = "2024"
 authors = ["g1e2x87"]
 license = "MIT OR Apache-2.0"
 description = "Self-hosted email client with IMAP/SMTP and OAuth support"
-repository = "https://github.com/openprx/prx_email"
+repository = "https://github.com/sylvode/email"
 
 [dependencies]
 rusqlite = { version = "0.31", features = ["bundled"] }

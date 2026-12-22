@@ -1,6 +1,6 @@
-# prx_email
+# Email (Sylvode Email)
 
-`prx_email` is a Rust email plugin for PRX with SQLite persistence and M4.3 production-hardening primitives.
+**Email** (`sylvode/email`) is a self-hosted Rust email engine and plugin with IMAP/SMTP, OAuth, and SQLite persistence.
 
 ## M4.3 capabilities
 
@@ -77,7 +77,7 @@ let report = plugin.run_sync_runner(&jobs, now_ts, &SyncRunnerConfig::default())
 One-time bootstrap script (minimal interaction): open consent URL once, paste callback URL/code, script exchanges and stores tokens locally.
 
 ```bash
-cd /opt/worker/code/prx_email
+cd /path/to/email
 chmod +x scripts/outlook_oauth_bootstrap.sh
 
 CLIENT_ID='<azure-app-client-id>' \
@@ -95,8 +95,8 @@ Notes:
 
 ## Links
 
-- [Documentation](https://docs.openprx.dev/en/prx-email/) — Full documentation (10 languages)
-- [Community](https://community.openprx.dev) — OpenPRX community forum
+- [Documentation](https://docs.sylvode.org/en/email/) — Full documentation
+- [Community](https://github.com/sylvode/community) — Sylvode community forum
 
 ## Operations docs
 

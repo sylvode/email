@@ -2,7 +2,7 @@
 
 ## Scope
 
-Runbook for operating `prx_email` in production with SQLite persistence.
+Runbook for operating Sylvode Email (`sylvode/email`) in production with SQLite persistence.
 
 ## Runtime configuration
 
